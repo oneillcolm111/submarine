@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submarine Arcade</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #111;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1rem;
+      margin: 0;
+    }
+    h1 {
+      margin-bottom: 2rem;
+    }
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      width: 100%;
+      max-width: 680px;
+    }
+    .game-card {
+      display: block;
+      background: #222;
+      color: #ffcc00;
+      text-decoration: none;
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-align: center;
+      border: 1px solid #333;
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    .game-card:hover {
+      transform: translateY(-3px);
+      border-color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+  <h1>Submarine Games</h1>
+  <div class="games-grid">
+    <a class="game-card" href="./ball/">⚽ Play Ball</a>
+    <a class="game-card" href="./drift/">🏎️ Play Drift</a>
+    <a class="game-card" href="./fishing/">🎣 Play Fishing</a>
+    <a class="game-card" href="./golf/">⛳ Play Golf</a>
+  </div>
+</body>
+</html>
